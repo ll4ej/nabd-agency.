@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-27T18:47:00Z",
+  "period": {
+    "start": "2026-12-20T18:47:00Z",
+    "end": "2026-12-27T18:47:00Z",
+    "label": "آخر 7 أيام"
+  },
+  "source": "Buffer",
+  "mode": "read_only_snapshot",
+  "accounts": [
+    {
+      "id": "6b20523bb77058c040c31ce3",
+      "name": "بلو",
+      "handle": "@plu056",
+      "posts": 246,
+      "impressions": 4003160,
+      "reactions": 4790,
+      "comments": 811,
+      "reposts": 125,
+      "engagementRate": 0.58,
+      "clicks": 5,
+      "metricsUpdatedAt": "2026-12-27T17:34:10.499Z"
+    },
+    {
+      "id": "6b213f1ab77058c040d0f805",
+      "name": "سعودي",
+      "handle": "@saudi507",
+      "posts": 132,
+      "impressions": 67840,
+      "reactions": 760,
+      "comments": 227,
+      "reposts": 9,
+      "engagementRate": 2.01,
+      "clicks": 0,
+      "metricsUpdatedAt": "2026-12-27T01:24:31.765Z"
+    },
+    {
+      "id": "6b21404eb77058c040d10680",
+      "name": "القيامة",
+      "handle": "@algiamh",
+      "posts": 127,
+      "impressions": 14872,
+      "reactions": 473,
+      "comments": 125,
+      "reposts": 5,
+      "engagementRate": 4.55,
+      "clicks": 0,
+      "metricsUpdatedAt": "2026-12-27T01:29:43.189Z"
+    }
+  ],
+  "notes": [
+    "بلو يتصدر حجم الانطباعات بفارق كبير، وهو الحساب ذو الأولوية في المراجعة.",
+    "معدل التفاعل الظاهر في Buffer أعلى لدى القيامة ثم سعودي ثم بلو؛ لا يُفسر منفرداً دون فحص نوع المنشورات وأعداد الانطباعات.",
+    "توقيت تحديث مؤشرات سعودي والقيامة أقدم من مؤشرات بلو؛ قد تكون الأرقام متأخرة حتى 24 ساعة."
+  ]
+}
