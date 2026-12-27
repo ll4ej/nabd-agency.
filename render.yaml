@@ -2,18 +2,14 @@ services:
   - type: web
     name: nabd-agency
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /health
-    disk:
-      name: nabd-data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_ENV
         value: production
       - key: DATA_DIR
-        value: /var/data
+        value: /tmp/nabd-data
       - key: NABD_ADMIN_TOKEN
         generateValue: true
