@@ -1,15 +1,6 @@
 services:
   - type: web
     name: nabd-agency
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
-    healthCheckPath: /health
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: DATA_DIR
-        value: /tmp/nabd-data
-      - key: NABD_ADMIN_TOKEN
-        generateValue: true
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./public
